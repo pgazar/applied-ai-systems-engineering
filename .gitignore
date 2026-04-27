@@ -13,3 +13,20 @@ venv/
 
 # Pytest cache
 .pytest_cache/
+
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Local logs
+logs/*.jsonl
+
+# Eval reports (committable selectively with `git add -f`)
+eval/results/*.json
+eval/results/*.html
