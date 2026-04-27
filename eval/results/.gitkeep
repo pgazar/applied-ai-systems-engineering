@@ -1,0 +1,4 @@
+# Keep this folder in git so eval/run_eval.py can write reports here
+# without `mkdir -p` failures on a fresh clone.  Reports themselves are
+# gitignored (see top-level .gitignore) — `git add -f eval/results/<file>`
+# to commit a specific submission report.

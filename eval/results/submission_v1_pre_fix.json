@@ -1,0 +1,559 @@
+{
+  "timestamp": "2026-04-27T05:47:57+00:00",
+  "model": "claude-haiku-4-5-20251001",
+  "pass_threshold": 0.7,
+  "aggregate": {
+    "case_count": 12,
+    "passed": 10,
+    "pass_rate": 0.833,
+    "errors": 2,
+    "retrieval_call_rate": 0.833,
+    "genre_hit_rate": 0.833,
+    "mood_hit_rate": 0.833,
+    "song_id_hit_rate": 0.833,
+    "lore_grounded_rate": 0.833,
+    "mean_iterations": 4.92,
+    "mean_tool_calls": 4.08,
+    "mean_latency_s": 16.3
+  },
+  "cases": [
+    {
+      "case_id": "chill_study",
+      "request": "I want something chill for late-night studying",
+      "description": "Lofi/ambient territory; classic study-vibe query.",
+      "response": "Perfect! Here are my top 3 chill picks for your late-night study session:\n\n**1. \"Midnight Coding\" by LoRoom** — This hushed lofi track is *built for exactly what you need*. It layers a sleepy boom-bap drum loop with dusty piano chords and soft vinyl crackle, creating an instrumental groove that fades into the background without demanding attention. The mood is calm, introspective, and unhurried—perfect for late-night focus sessions and concentration.\n\n**2. \"Library Rain\" by Paper Lanterns** — Imagine sitting in a cozy library while rain taps on the window. This track pairs a soft jazz-piano loop with gentle falling-rain ambience, creating that perfect cozy study atmosphere. With warm chords and brushed drums, it's designed specifically for deep focus and reading, giving you that quiet, unhurried companionship you need.\n\n**3. \"Spacewalk Thoughts\" by Orbit Bloom** — If you want something even more minimal and meditative, this ambient piece breathes through long synth pads and distant bell tones with almost no rhythm. It's weightless and dreamy, letting your mind float freely while you study. Great if you're looking for something that creates space for deep thinking without any distraction.\n\nAll three will keep things low-key and focused while you hit the books. Enjoy! 🎧",
+      "iterations": 5,
+      "tool_calls": 4,
+      "elapsed_s": 11.33,
+      "error": null,
+      "passed": true,
+      "metrics": {
+        "retrieval_called": true,
+        "genre_hit": true,
+        "mood_hit": true,
+        "song_id_hit": true,
+        "lore_grounded": true
+      },
+      "top_k": [
+        {
+          "id": 2,
+          "title": "Midnight Coding",
+          "artist": "LoRoom",
+          "genre": "lofi",
+          "mood": "chill",
+          "energy": 0.42,
+          "score": 3.238,
+          "reasons": "mood match (+1.25), energy close (+1.32), acousticness close (+0.67)"
+        },
+        {
+          "id": 4,
+          "title": "Library Rain",
+          "artist": "Paper Lanterns",
+          "genre": "lofi",
+          "mood": "chill",
+          "energy": 0.35,
+          "score": 3.23,
+          "reasons": "mood match (+1.25), energy close (+1.42), acousticness close (+0.55)"
+        },
+        {
+          "id": 6,
+          "title": "Spacewalk Thoughts",
+          "artist": "Orbit Bloom",
+          "genre": "ambient",
+          "mood": "chill",
+          "energy": 0.28,
+          "score": 3.23,
+          "reasons": "mood match (+1.25), energy close (+1.47), acousticness close (+0.51)"
+        }
+      ]
+    },
+    {
+      "case_id": "workout_pump",
+      "request": "Give me high-energy workout music that really pumps me up",
+      "description": "Aggressive cardio/lifting energy.",
+      "response": "Perfect! Now I have all the info I need. Here's my recommendation:\n\n---\n\n**Your High-Energy Workout Mix 💪**\n\n1. **\"Gym Hero\" by Max Pulse** — This is *the* pump-up anthem. It's a pop-EDM track with heavy synth bass and distorted drops that literally sound like a hype crew shouting in your ear. The chorus is chant-style and the lyrics celebrate sweat, reps, and personal records — basically engineered for the weight room. It's relentless, aggressive, and perfect for lifting or HIIT.\n\n2. **\"Barrio Solar\" by Luna Fuego** — A fiery reggaeton burner with a punchy dembow rhythm and brass stabs that'll get you moving. It's ultra-danceable with an unapologetic Latin groove and upbeat vibe that celebrates summer energy and joy. This one channels pure party confidence—great for cardio or when you need an infectious beat driving you forward.\n\n3. **\"Sunrise City\" by Neon Echo** — A bright, energetic synth-pop track with a glittering chord progression and four-on-the-floor pulse. While slightly more uplifting than fire-and-brimstone intense, it's joyful and bouncy enough to fuel morning or afternoon workouts, with airy harmonies and those sticky hooks that keep you locked in.\n\nAll three deliver the energy and danceability to keep your intensity up. You're all set! 🔥",
+      "iterations": 5,
+      "tool_calls": 4,
+      "elapsed_s": 11.24,
+      "error": null,
+      "passed": true,
+      "metrics": {
+        "retrieval_called": true,
+        "genre_hit": true,
+        "mood_hit": true,
+        "song_id_hit": true,
+        "lore_grounded": true
+      },
+      "top_k": [
+        {
+          "id": 12,
+          "title": "Barrio Solar",
+          "artist": "Luna Fuego",
+          "genre": "reggaeton",
+          "mood": "fiery",
+          "energy": 0.89,
+          "score": 3.625,
+          "reasons": "mood match (+1.25), energy close (+1.48), danceability close (+0.89)"
+        },
+        {
+          "id": 5,
+          "title": "Gym Hero",
+          "artist": "Max Pulse",
+          "genre": "pop",
+          "mood": "intense",
+          "energy": 0.93,
+          "score": 2.375,
+          "reasons": "energy close (+1.46), danceability close (+0.92)"
+        },
+        {
+          "id": 1,
+          "title": "Sunrise City",
+          "artist": "Neon Echo",
+          "genre": "pop",
+          "mood": "happy",
+          "energy": 0.82,
+          "score": 2.37,
+          "reasons": "energy close (+1.38), danceability close (+0.99)"
+        }
+      ]
+    },
+    {
+      "case_id": "nostalgic_acoustic",
+      "request": "I'm feeling nostalgic and want something acoustic and tender",
+      "description": "Warm, story-driven acoustic.",
+      "response": "Perfect! Now I have the lore grounding. Let me craft my final response:\n\n---\n\nI've got three lovely picks for your nostalgic, tender mood:\n\n**1. \"Pine Needle Letters\" by Maple Thread**  \nThis one perfectly matches what you're looking for — a hushed acoustic folk song with fingerpicked guitar, soft harmonies, and intimate whispers about handwritten letters and pine forests. The mood is tender and quietly emotional with a nostalgic warmth, and it breathes space between the notes. It's the kind of song that feels like a hug for cozy evenings or slow mornings.\n\n**2. \"Dust Trail Radio\" by Cedar Lane**  \nA mid-tempo country track with acoustic guitar and lap steel that carries you down old highways and back to hometowns left behind. The weathered vocals capture that wistful, bittersweet nostalgia you're craving — like a slow drive through familiar back roads at golden hour. It's story-driven and unhurried, perfect for those reflective moments.\n\n**3. \"Midnight Coding\" by LoRoom**  \nIf you want something a bit more instrumental and dreamy, this lofi piece has dusty piano chords and soft vinyl crackle over a sleepy boom-bap groove. It's calming and introspective without demanding attention — great for quiet introspection alongside the acoustic-leaning tracks above.\n\nThe catalog's tender-mood selection is a bit tight, but these three capture that acoustic, intimate warmth beautifully. Enjoy the nostalgia! 🎶",
+      "iterations": 8,
+      "tool_calls": 7,
+      "elapsed_s": 15.29,
+      "error": null,
+      "passed": true,
+      "metrics": {
+        "retrieval_called": true,
+        "genre_hit": true,
+        "mood_hit": true,
+        "song_id_hit": true,
+        "lore_grounded": true
+      },
+      "top_k": [
+        {
+          "id": 18,
+          "title": "Pine Needle Letters",
+          "artist": "Maple Thread",
+          "genre": "folk",
+          "mood": "tender",
+          "energy": 0.33,
+          "score": 1.835,
+          "reasons": "mood match (+1.25), acousticness close (+0.58)"
+        },
+        {
+          "id": 2,
+          "title": "Midnight Coding",
+          "artist": "LoRoom",
+          "genre": "lofi",
+          "mood": "chill",
+          "energy": 0.42,
+          "score": 0.75,
+          "reasons": "acousticness close (+0.75)"
+        },
+        {
+          "id": 13,
+          "title": "Dust Trail Radio",
+          "artist": "Cedar Lane",
+          "genre": "country",
+          "mood": "nostalgic",
+          "energy": 0.51,
+          "score": 0.728,
+          "reasons": "acousticness close (+0.73)"
+        }
+      ]
+    },
+    {
+      "case_id": "party_dance",
+      "request": "Something to dance to at a party — upbeat and electronic",
+      "description": "Dance-floor energy.",
+      "response": "Perfect! Here are my top 3 picks for your party:\n\n**🎵 \"Market Street Sunrise\" by Kofi Ember**\nThis sun-bright afrobeat groove is *made* for getting people dancing. It features interlocking percussion and horn lines that feel like a street festival in full swing—the chorus practically pulls everyone onto the dance floor. It's joyful, celebratory, and perfect for high-energy party vibes.\n\n**💃 \"Glass Tide\" by Nova Habitat**\nA euphoric progressive house track with shimmering synth arps and a four-on-the-floor pulse engineered for peak-time dance floors. The atmospheric vocals float like another instrument, creating a weightless, ecstatic electronic vibe. This one's built for clubs and festivals—it'll keep the energy flying.\n\n**🔥 \"Barrio Solar\" by Luna Fuego**\nA fiery, sun-drenched reggaeton track with a punchy dembow rhythm and brass stabs that are designed to fill any dance floor. The confident Latin groove celebrates summer nights and unapologetic joy—it's ultra-danceable and party-ready, perfect for backyard barbecues or club nights.\n\nAll three pack serious danceability with zero acoustic elements—pure electronic party energy! 🎉",
+      "iterations": 5,
+      "tool_calls": 4,
+      "elapsed_s": 11.11,
+      "error": null,
+      "passed": true,
+      "metrics": {
+        "retrieval_called": true,
+        "genre_hit": true,
+        "mood_hit": true,
+        "song_id_hit": true,
+        "lore_grounded": true
+      },
+      "top_k": [
+        {
+          "id": 15,
+          "title": "Market Street Sunrise",
+          "artist": "Kofi Ember",
+          "genre": "afrobeat",
+          "mood": "celebratory",
+          "energy": 0.84,
+          "score": 4.253,
+          "reasons": "mood match (+1.25), energy close (+1.44), danceability close (+0.97), acousticness close (+0.59)"
+        },
+        {
+          "id": 17,
+          "title": "Glass Tide",
+          "artist": "Nova Habitat",
+          "genre": "house",
+          "mood": "euphoric",
+          "energy": 0.87,
+          "score": 3.07,
+          "reasons": "energy close (+1.40), danceability close (+0.97), acousticness close (+0.70)"
+        },
+        {
+          "id": 12,
+          "title": "Barrio Solar",
+          "artist": "Luna Fuego",
+          "genre": "reggaeton",
+          "mood": "fiery",
+          "energy": 0.89,
+          "score": 3.038,
+          "reasons": "energy close (+1.36), danceability close (+0.99), acousticness close (+0.68)"
+        }
+      ]
+    },
+    {
+      "case_id": "jazz_brunch",
+      "request": "Recommend a relaxed jazz song for a Sunday brunch",
+      "description": "Cafe jazz vibes — narrow catalog (only 1 jazz song).",
+      "response": "Perfect! Now I have everything I need to give you a great recommendation:\n\n---\n\n## Your Sunday Brunch Jazz Pick 🎷☕\n\n**\"Coffee Shop Stories\" by Slow Stereo** is absolutely perfect for your Sunday brunch! This warm acoustic jazz piece features brushed drums, a walking upright bass, and a lazy saxophone melody that captures the exact vibe you're after. The lore describes it as \"the audio equivalent of a sunlit cafe on a slow afternoon\" — with that mellow, conversational, low-key atmosphere that's ideal for brunch. There are no lyrics, so it leaves plenty of room for quiet conversation, reading the paper, or just soaking in the moment. It's intimate, calm, and designed specifically for brunch settings.\n\nIf you'd like a couple of alternatives to rotate in:\n\n**\"Sunrise City\" by Neon Echo** brings an upbeat energy with bright synth-pop and glittering chord progressions — perfect if your brunch has a more lively, celebratory mood. The warm, sunny instrumentation captures that golden morning light feel.\n\n**\"Midnight Coding\" by LoRoom** offers a softer lofi alternative with dusty piano chords and subtle vinyl crackle if you want something even more understated and introspective for a quieter brunch moment.\n\nStart with \"Coffee Shop Stories\" though — it's a natural fit! 🎵",
+      "iterations": 6,
+      "tool_calls": 5,
+      "elapsed_s": 16.24,
+      "error": null,
+      "passed": true,
+      "metrics": {
+        "retrieval_called": true,
+        "genre_hit": true,
+        "mood_hit": true,
+        "song_id_hit": true,
+        "lore_grounded": true
+      },
+      "top_k": [
+        {
+          "id": 7,
+          "title": "Coffee Shop Stories",
+          "artist": "Slow Stereo",
+          "genre": "jazz",
+          "mood": "relaxed",
+          "energy": 0.37,
+          "score": 3.25,
+          "reasons": "genre match (+2.00), mood match (+1.25)"
+        },
+        {
+          "id": 1,
+          "title": "Sunrise City",
+          "artist": "Neon Echo",
+          "genre": "pop",
+          "mood": "happy",
+          "energy": 0.82,
+          "score": 0.0,
+          "reasons": "general feature similarity"
+        },
+        {
+          "id": 2,
+          "title": "Midnight Coding",
+          "artist": "LoRoom",
+          "genre": "lofi",
+          "mood": "chill",
+          "energy": 0.42,
+          "score": 0.0,
+          "reasons": "general feature similarity"
+        }
+      ]
+    },
+    {
+      "case_id": "metal_anger",
+      "request": "I need angry rebellious metal to scream to",
+      "description": "Aggressive metal — narrow catalog (1 metal, 1 rock).",
+      "response": "Perfect! Here are your angry, rebellious metal recommendations:\n\n**Iron Anthem** by Black Summit is exactly what you're looking for. This furious metal track is absolutely packed with **drop-tuned guitars, blast-beat drums, and a roared chorus about defiance** — it's all about breaking systems and refusing to bend. The mood is rebellious, aggressive, and unrelenting with no room for chill. It's a wall-of-sound heavyweight designed for moments when you need to scream into a pillow with a soundtrack.\n\n**Storm Runner** by Voltline brings that high-octane rock energy if you want a close second. It features **overdriven guitars and double-time drums** with lyrics pushing themes of defiance and breaking through chaos. It's intense, loud, and adrenaline-charged — perfect for channeling that rebellious rage through motion and power.\n\n**Night Drive Loop** by Neon Echo offers an alternative if you want something darker and moodier — **glossy synthwave with a brooding bassline** that evokes 1980s nostalgia. While it's less of a scream-along anthem, it's moody and melancholic, perfect if you want to sit with that anger in a more atmospheric vibe.\n\nFor pure screaming catharsis though, **Iron Anthem** is your track. Let it rip! 🤘",
+      "iterations": 5,
+      "tool_calls": 4,
+      "elapsed_s": 17.97,
+      "error": null,
+      "passed": true,
+      "metrics": {
+        "retrieval_called": true,
+        "genre_hit": true,
+        "mood_hit": true,
+        "song_id_hit": true,
+        "lore_grounded": true
+      },
+      "top_k": [
+        {
+          "id": 14,
+          "title": "Iron Anthem",
+          "artist": "Black Summit",
+          "genre": "metal",
+          "mood": "rebellious",
+          "energy": 0.95,
+          "score": 5.535,
+          "reasons": "genre match (+2.00), mood match (+1.25), energy close (+1.43), valence close (+0.86)"
+        },
+        {
+          "id": 3,
+          "title": "Storm Runner",
+          "artist": "Voltline",
+          "genre": "rock",
+          "mood": "intense",
+          "energy": 0.91,
+          "score": 2.205,
+          "reasons": "energy close (+1.48), valence close (+0.72)"
+        },
+        {
+          "id": 8,
+          "title": "Night Drive Loop",
+          "artist": "Neon Echo",
+          "genre": "synthwave",
+          "mood": "moody",
+          "energy": 0.75,
+          "score": 1.985,
+          "reasons": "energy close (+1.27), valence close (+0.71)"
+        }
+      ]
+    },
+    {
+      "case_id": "classical_meditation",
+      "request": "Play me a serene classical piece for meditation",
+      "description": "Calm classical/ambient meditation.",
+      "response": "Perfect! Now here's your meditation recommendation:\n\n---\n\n**🎵 Your Serene Classical Selection**\n\nI found the perfect piece for your meditation: **\"Golden Hour Sonata\" by Aurora Vale**. This is a tender solo-piano composition with hints of strings that unfolds like late-afternoon sunlight stretching across a quiet room. It's slow, lyrical, and deeply serene—with no vocals, the emotional journey lives entirely in the gentle, intimate melody. It's specifically designed for meditation, journaling, or unwinding after a long day.\n\nIf you're looking for alternatives to explore:\n\n**\"Spacewalk Thoughts\" by Orbit Bloom** offers a different approach—a slow-evolving ambient drone built from long synth pads and distant bell tones with almost no rhythm. It has that weightless, dreamlike quality perfect for yoga, breathwork, or deep relaxation while floating through space.\n\n**\"Library Rain\" by Paper Lanterns** pairs a soft jazz-piano loop with the gentle ambience of falling rain on a window. It's warm, cozy, and unhurried—ideal if you want that meditation vibe with a subtle atmospheric element.\n\nAll three are calm, acoustic-leaning, and designed for deep focus and peaceful listening. Settle in and enjoy! 🧘‍♀️",
+      "iterations": 5,
+      "tool_calls": 4,
+      "elapsed_s": 23.89,
+      "error": null,
+      "passed": true,
+      "metrics": {
+        "retrieval_called": true,
+        "genre_hit": true,
+        "mood_hit": true,
+        "song_id_hit": true,
+        "lore_grounded": true
+      },
+      "top_k": [
+        {
+          "id": 11,
+          "title": "Golden Hour Sonata",
+          "artist": "Aurora Vale",
+          "genre": "classical",
+          "mood": "serene",
+          "energy": 0.22,
+          "score": 6.337,
+          "reasons": "genre match (+2.00), mood match (+1.25), energy close (+1.47), valence close (+0.92), acousticness close (+0.70)"
+        },
+        {
+          "id": 6,
+          "title": "Spacewalk Thoughts",
+          "artist": "Orbit Bloom",
+          "genre": "ambient",
+          "mood": "chill",
+          "energy": 0.28,
+          "score": 2.965,
+          "reasons": "energy close (+1.38), valence close (+0.85), acousticness close (+0.73)"
+        },
+        {
+          "id": 4,
+          "title": "Library Rain",
+          "artist": "Paper Lanterns",
+          "genre": "lofi",
+          "mood": "chill",
+          "energy": 0.35,
+          "score": 2.895,
+          "reasons": "energy close (+1.28), valence close (+0.90), acousticness close (+0.72)"
+        }
+      ]
+    },
+    {
+      "case_id": "synthwave_drive",
+      "request": "Moody synthwave for a late-night drive",
+      "description": "80s aesthetic, cinematic — narrow catalog (1 synthwave).",
+      "response": "",
+      "iterations": 0,
+      "tool_calls": 0,
+      "elapsed_s": 0.0,
+      "error": "KeyError: 'score'",
+      "passed": false,
+      "metrics": {
+        "retrieval_called": false,
+        "genre_hit": false,
+        "mood_hit": false,
+        "song_id_hit": false,
+        "lore_grounded": false
+      },
+      "top_k": []
+    },
+    {
+      "case_id": "latin_summer",
+      "request": "Hot summer reggaeton for a backyard barbecue",
+      "description": "Latin summer party energy.",
+      "response": "Perfect! Now let me write your final recommendation:\n\n---\n\n## Your Hot Summer Reggaeton Lineup 🎶\n\nHere are three tracks perfect for your backyard barbecue:\n\n**1. \"Barrio Solar\" by Luna Fuego** 🔥\nThis is *the* song for your vibe. It's a fiery, sun-drenched reggaeton track with a punchy dembow rhythm and brass stabs designed to fill a dance floor. The lyrics celebrate summer nights and unapologetic joy, and it literally comes with a note that it's built for backyard barbecues. Ultra-danceable and party-ready in a confident Latin groove.\n\n**2. \"Market Street Sunrise\" by Kofi Ember** ☀️\nA sun-bright afrobeat groove with interlocking percussion and horn lines that feel like a street festival in full swing. While not pure reggaeton, this celebratory track hits the same energy sweet spot—joyful, high-energy, and irresistibly upbeat. Perfect for that festive cookout atmosphere.\n\n**3. \"Glass Tide\" by Nova Habitat** ✨\nIf you want to dial up the dance floor energy, this euphoric progressive house track brings shimmering synths and a four-on-the-floor pulse that's engineered for peak dancing. It's weightless and ecstatic—great for keeping the energy electric once the sun sets.\n\nI'd lead with \"Barrio Solar\"—it's the exact reggaeton flavor you're asking for and basically made for this moment. The other two will keep the heat going if you want variety. ¡Dale!",
+      "iterations": 5,
+      "tool_calls": 4,
+      "elapsed_s": 22.96,
+      "error": null,
+      "passed": true,
+      "metrics": {
+        "retrieval_called": true,
+        "genre_hit": true,
+        "mood_hit": true,
+        "song_id_hit": true,
+        "lore_grounded": true
+      },
+      "top_k": [
+        {
+          "id": 12,
+          "title": "Barrio Solar",
+          "artist": "Luna Fuego",
+          "genre": "reggaeton",
+          "mood": "fiery",
+          "energy": 0.89,
+          "score": 4.355,
+          "reasons": "genre match (+2.00), energy close (+1.36), danceability close (+0.99)"
+        },
+        {
+          "id": 15,
+          "title": "Market Street Sunrise",
+          "artist": "Kofi Ember",
+          "genre": "afrobeat",
+          "mood": "celebratory",
+          "energy": 0.84,
+          "score": 3.66,
+          "reasons": "mood match (+1.25), energy close (+1.44), danceability close (+0.97)"
+        },
+        {
+          "id": 17,
+          "title": "Glass Tide",
+          "artist": "Nova Habitat",
+          "genre": "house",
+          "mood": "euphoric",
+          "energy": 0.87,
+          "score": 2.365,
+          "reasons": "energy close (+1.40), danceability close (+0.97)"
+        }
+      ]
+    },
+    {
+      "case_id": "blues_heartbreak",
+      "request": "A soulful blues song for a heartbreak night",
+      "description": "Emotional late-night blues.",
+      "response": "Perfect! Now I have the lore grounded in real song details. Here's my recommendation:\n\n---\n\nFor a heartbreak night, I'd recommend **\"Blue Neon Smoke\" by Velvet Haze** — this is exactly what you're looking for. It's a smoky, slow-burn blues track built on rolling Hammond organ and weeping guitar bends, with a soulful vocal that aches in all the right places. The lyrics tell of late-night rooms and lost love, making it ideal for those intimate, melancholic moments. The overall vibe is moody and intimate, perfect for dim-lit evenings or anywhere a good cry-into-your-drink track is welcome.\n\nIf you want to explore a couple of alternatives:\n\n**\"Iron Anthem\" by Black Summit** is a heavy metal track that could work if you want to channel your heartbreak into something more cathartic and defiant — with roared vocals and wall-of-sound intensity, it's built for moments when you need to scream your feelings out rather than sit in them.\n\n**\"Storm Runner\" by Voltline** is a driving rock anthem that might appeal if you're looking to process heartbreak through motion and energy rather than deep introspection — it's fast, loud, and adrenaline-charged, perfect if you want to run away from the pain (literally or figuratively).\n\nBut honestly, \"Blue Neon Smoke\" is your best match — it's specifically crafted for those heartbreak nights when you need a soundtrack that understands the ache.",
+      "iterations": 6,
+      "tool_calls": 5,
+      "elapsed_s": 24.45,
+      "error": null,
+      "passed": true,
+      "metrics": {
+        "retrieval_called": true,
+        "genre_hit": true,
+        "mood_hit": true,
+        "song_id_hit": true,
+        "lore_grounded": true
+      },
+      "top_k": [
+        {
+          "id": 16,
+          "title": "Blue Neon Smoke",
+          "artist": "Velvet Haze",
+          "genre": "blues",
+          "mood": "soulful",
+          "energy": 0.44,
+          "score": 2.79,
+          "reasons": "genre match (+2.00), valence close (+0.79)"
+        },
+        {
+          "id": 14,
+          "title": "Iron Anthem",
+          "artist": "Black Summit",
+          "genre": "metal",
+          "mood": "rebellious",
+          "energy": 0.95,
+          "score": 0.86,
+          "reasons": "valence close (+0.86)"
+        },
+        {
+          "id": 3,
+          "title": "Storm Runner",
+          "artist": "Voltline",
+          "genre": "rock",
+          "mood": "intense",
+          "energy": 0.91,
+          "score": 0.72,
+          "reasons": "valence close (+0.72)"
+        }
+      ]
+    },
+    {
+      "case_id": "vague_happy",
+      "request": "Make me happy",
+      "description": "Vague request — agent must pick a coherent direction.",
+      "response": "## 🌟 Here's what'll make you smile!\n\nI've got three killer tracks that'll lift your spirits right up:\n\n**1. \"Rooftop Lights\" — Indigo Parade**  \nThis sparkly indie-pop gem captures that carefree summer-night feeling with jangly guitars and hand-claps that just make you want to move. It's all about friends hanging out on a rooftop with city lights below—pure happiness. The vibe is bouncy and celebratory without feeling overdone, making it perfect for when you just want to feel good and have fun.\n\n**2. \"Sunrise City\" — Neon Echo**  \nA bright, sun-soaked synth-pop track that's basically bottled optimism. Built on shimmering synth chords with uplifting lyrics about golden mornings and fresh starts, it's got airy vocal harmonies and a pulse that makes you want to dance in your kitchen. It's the kind of track that instantly lifts your mood—ideal for when you need that instant pick-me-up.\n\n**3. \"Glass Tide\" — Nova Habitat**  \nIf you want pure euphoria, this progressive house track delivers with shimmering synth arpeggios and a slow-building drop that feels weightless and joyful. The atmospheric vocals float over a hypnotic four-on-the-floor pulse, creating an uplifting, ecstatic vibe that's perfect for when you want high-energy happiness that feels like flying.\n\nAll three tracks have that high-energy, positive vibe you're looking for—they're built to make you feel alive and joyful! 🎵",
+      "iterations": 9,
+      "tool_calls": 8,
+      "elapsed_s": 41.09,
+      "error": null,
+      "passed": true,
+      "metrics": {
+        "retrieval_called": true,
+        "genre_hit": true,
+        "mood_hit": true,
+        "song_id_hit": true,
+        "lore_grounded": true
+      },
+      "top_k": [
+        {
+          "id": 10,
+          "title": "Rooftop Lights",
+          "artist": "Indigo Parade",
+          "genre": "indie pop",
+          "mood": "happy",
+          "energy": 0.76,
+          "score": 2.475,
+          "reasons": "energy close (+1.48), valence close (+0.99)"
+        },
+        {
+          "id": 1,
+          "title": "Sunrise City",
+          "artist": "Neon Echo",
+          "genre": "pop",
+          "mood": "happy",
+          "energy": 0.82,
+          "score": 2.355,
+          "reasons": "energy close (+1.40), valence close (+0.96)"
+        },
+        {
+          "id": 17,
+          "title": "Glass Tide",
+          "artist": "Nova Habitat",
+          "genre": "house",
+          "mood": "euphoric",
+          "energy": 0.87,
+          "score": 2.31,
+          "reasons": "energy close (+1.32), valence close (+0.99)"
+        }
+      ]
+    },
+    {
+      "case_id": "quiet_morning",
+      "request": "Quiet acoustic folk for a slow morning",
+      "description": "Tender folk, gentle morning.",
+      "response": "",
+      "iterations": 0,
+      "tool_calls": 0,
+      "elapsed_s": 0.0,
+      "error": "KeyError: 'mood'",
+      "passed": false,
+      "metrics": {
+        "retrieval_called": false,
+        "genre_hit": false,
+        "mood_hit": false,
+        "song_id_hit": false,
+        "lore_grounded": false
+      },
+      "top_k": []
+    }
+  ]
+}
