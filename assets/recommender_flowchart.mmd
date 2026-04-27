@@ -1,0 +1,9 @@
+flowchart LR
+    A["User Preferences"] --> B["Load songs from data/songs.csv"]
+    B --> C["Loop through each song"]
+    C --> D["Check genre and mood"]
+    C --> E["Measure numeric similarity"]
+    D --> F["Build score and reasons"]
+    E --> F
+    F --> G["Sort from highest to lowest"]
+    G --> H["Return Top K recommendations"]
